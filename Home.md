@@ -1,6 +1,6 @@
 Welcome to the Omaha Mental Health User Group wiki!
 
-Here's a really basic homepage for now.
+If you're looking for the mental health resources, they're [[here|Resources]].
 
 ## Who Are We?
 OMHUG is exactly what it sounds like - a user group. It just happens to be one for your brain instead of for a programming language. We're combining the technology world's concept of a meetup with the psychology world's concept of a peer support group to provide a safe, confidential, and semi-anonymous place to share your experiences and to ask for help.
@@ -18,9 +18,12 @@ The mission statement of OMHUG is:
 ## When and Where Do We Meet?
 This is TBD for now. (Also a link to the meetup group?)
 
-## Important Pages
-[[Confidentiality Policy]]  
-[[Rules]]  
-[[Meeting Structure]]  
-  
-##Resources
+## How Do We Run Meetings?
+OMHUG operates with a strict [[Confidentiality Policy]]. Here are our [[Rules]].
+
+We use Lean Coffee in our [[Meeting Structure]].
+
+## How Do You Get in Contact?
+(We need an email for questions, etc.)
+
+The first step is to show up to a meeting. We have a Google Calendar with meeting dates, times, and locations [here] (need to create this). Once you've been to a meeting, we can send you an invite to our Slack group, which is how we communicate announcements and so on.
