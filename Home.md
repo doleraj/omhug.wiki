@@ -8,9 +8,14 @@ If you're looking for our list of mental health resources in the Omaha area, the
 OMHUG is exactly what it sounds like - a user group. It just happens to be one for your brain instead of for a programming language. We're combining the technology world's concept of a meetup with the psychology world's concept of a peer support group to provide a safe, confidential, and semi-anonymous place to share your experiences and to ask for help.
 
 The mission statement of OMHUG is:
-> We want to provide mental health resources, knowledge, and lifehacks as well as a safe space for listening and venting to the technical community in the Omaha area. We provide this with a periodic meetup, persistent digital resources, and a culture of acceptance and acknowledgement.  
->  
-> We believe there are unique and interesting pressures facing developers and other technical professions, and that together we can discover and develop new ways to assist ourselves in overcoming these pressures in ways that have less of an impact on us, our families, and our leisure time.
+> Our goal is to provide mental health support to the technical community in the Omaha area. We meet this goal with two complementary methods:
+> 1) We host a recurring meetup where we can listen to and support each other in a safe environment. This meetup must foster a culture of acceptance and respect.
+> 2) We develop and provide persistent digital resources, including general mental health knowledge, suggestions and lifehacks, and contact info for local organizations and programs.
+> 
+> We believe that people in technical professions face unique pressures in their jobs, which can promote harmful habits or have other negative consequences for those who are also mental health consumers. Together, we intend to discover and develop new ways to assist ourselves in overcoming these pressures in ways that reduce their impact on us, our families, and our leisure time.
+
+
+
 
 ## Who Are You?
 * If you are in a technical profession in Omaha, and you are a consumer of mental health or have been diagnosed with a mental disorder, you are absolutely welcome to attend.
