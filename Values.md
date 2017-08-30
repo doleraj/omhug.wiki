@@ -13,7 +13,7 @@ This should be reasonably self-explanatory, but to help clarify things we've cal
 Each OMHUG attendee should hold absolute respect for other attendees. Everyone who is at an OMHUG meeting is a human being and we should respect them accordingly. 
 
 ### Unconditional Compassion
-Each OMHUG attendee should practice strenuous compassion for other attendees. Everyone who is at OMHUG has their own experiences with mental health or mental disorders and we should be compassionate towards their emotions accordingly.
+Each OMHUG attendee should practice strenuous compassion for other attendees. Everyone who is at OMHUG has their own experiences with mental health or mental disorders and we should be compassionate towards their emotions.
 
 ### Confidentiality
 As part of respect for other OMHUG attendees, we should follow the [[Confidentiality]] guidelines and be judicious about what we say outside of the group.
