@@ -5,4 +5,4 @@ Please reconsider before sharing the following things outside of OMHUG itself:
 * Where an OMHUG attendee works.
 * The details of anything an OMHUG attendee has said at a meeting.  
 
-You may talk freely about OMHUG itself, including what we are, how we run, and the sorts of things we do or discuss at our meetings. Please feel free to invite others who you feel might be helped by the group.
+You may talk freely about OMHUG itself, including what we are, how we run, and the sorts of things we do or discuss at our meetings. Please feel free to invite others who you feel might be helped by the group. Please also feel free to invite others to the OMHUG Slack group.
