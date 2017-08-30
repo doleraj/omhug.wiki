@@ -4,6 +4,7 @@
     * The NE DHHS Emergency Services are described on their site at http://www.regionsix.com/services/emergency-services/. 
 
 ## Local Omaha Resources
+* http://www.regionsix.com/consumers/
 
 ## Resources Across the Web
 * http://devpressed.com/
