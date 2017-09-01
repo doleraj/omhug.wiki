@@ -24,7 +24,17 @@ OMHUG is open to everyone who feels they might benefit from attending. There are
 If you are simply interested in mental health (either for yourself or for a family member) you are welcome to attend, but we ask that you be respectful of the other attendees.
 
 ## When and Where Do We Meet?
-This is TBD for now. (Also a link to the meetup group?)
+We meet at the Omaha Maker Group (8410 K Street, Suite #5, Omaha, NE) on the [tbd] Friday of every month.
+(Also a link to the meetup group?)
+
+### Why Do We Meet in a Makerspace?
+1. It's free.
+1. It's regularly available (unlike most of the public libraries in the area).
+1. It has no requirement for the meeting to be public (like the DoSpace does).
+1. It isn't someone's workplace (unlike a lot of technical meetups in the area), allowing us to keep confidentiality for attendees.
+1. It isn't public (like a restaurant, bar, or coffee shop) so there's less chance of running into someone.
+
+We might change where we meet if our circumstances change. If our meeting place makes you feel uncomfortable about attending, *please* contact us and we'll try to figure something out.
 
 ## How Do We Run Meetings?
 OMHUG operates in a fairly fluid (agile!) manner and our meetings can vary in content depending on what attendees want and if there's anything special scheduled that week. We do follow a rough [[Meeting Structure]] which uses Lean Coffee as the default model for driving discussion. 
@@ -32,6 +42,7 @@ OMHUG operates in a fairly fluid (agile!) manner and our meetings can vary in co
 We have very few [[Rules]] for the meetings. The only one you actually need to know is that attendees must follow the OMHUG [[Values]].
 
 ## How Do You Get in Contact?
-(We need an email for questions, etc.)
+You can email us [here](omaha.mhug@gmail.com) or you can hit us up on twitter at [@oma_mhug](https://twitter.com/oma_mhug).
 
-The first step is to show up to a meeting. We have a Google Calendar with meeting dates, times, and locations [here] (need to create this). Once you've been to a meeting, we can send you an invite to our Slack group, which is how we communicate announcements and so on.
+The other way to get in contact is to show up to a meeting. We have a Google Calendar with our meetings [here](https://calendar.google.com/calendar/embed?src=1htjubb2d7b8i66g7rf2j4957o%40group.calendar.google.com&ctz=America/Chicago)
+ ([ical version](https://calendar.google.com/calendar/ical/1htjubb2d7b8i66g7rf2j4957o%40group.calendar.google.com/public/basic.ics)). Once you get in touch with us, we can send you an invite to our Slack group, which is how we communicate announcements but also a place where we can chat and support each other in realtime.
